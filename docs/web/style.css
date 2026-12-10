@@ -65,3 +65,66 @@ nav a {
 nav a:hover {
     color: #8b5cf6;
 }
+
+/* PORTADA PRINCIPAL */
+
+.hero {
+    padding: 110px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #11111b, #292044);
+}
+
+.hero h2 {
+    font-size: 52px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #c4c4d4;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+/* BOTONES */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    background-color: #8b5cf6;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #7c3aed;
+}
+
+.btn-secondary {
+    background-color: #22c55e;
+    color: #11111b;
+}
+
+.btn-secondary:hover {
+    background-color: #16a34a;
+}
+
