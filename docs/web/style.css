@@ -1,0 +1,31 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #11111b;
+    color: #ffffff;
+}
+
+/* COLORES PRINCIPALES */
+
+:root {
+    --color-principal: #8b5cf6;
+    --color-colaboracion: #22c55e;
+    --color-fondo: #11111b;
+    --color-tarjeta: #1e1e2e;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
