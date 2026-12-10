@@ -1,0 +1,15 @@
+
+site_name: Tuned - Proyecto Intermodular ASIR
+site_description: Plataforma digital de conexión y contratación de músicos para eventos
+site_author: Proyecto ASIR
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+
+nav:
+  - Inicio: index.md
+  - Introducción: 01_introduccion.md
